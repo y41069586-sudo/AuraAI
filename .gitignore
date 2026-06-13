@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Builds / artifacts
+dist/
+**/dist/
+web-build/
+**/.expo/
+**/data/
+mobile/dist/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Env
+.env
+**/.env
+
+# Databases
+*.db
+*.db-shm
+*.db-wal
+
+# OS / editor
+.DS_Store
+*.orig.*
+expo-env.d.ts
