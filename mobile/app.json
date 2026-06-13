@@ -1,0 +1,43 @@
+{
+  "expo": {
+    "name": "AURA AI",
+    "slug": "aura-ai",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "auraai",
+    "userInterfaceStyle": "dark",
+    "backgroundColor": "#0A0A0D",
+    "newArchEnabled": true,
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#0A0A0D"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "ai.aura.app",
+      "infoPlist": {
+        "NSCameraUsageDescription": "AURA AI benötigt Kamerazugriff, um dein Outfit zu analysieren.",
+        "NSPhotoLibraryUsageDescription": "AURA AI benötigt Zugriff auf deine Fotos, um Bilder hochzuladen.",
+        "NSUserTrackingUsageDescription": "Mit deiner Zustimmung verbessern wir Empfehlungen (optional)."
+      }
+    },
+    "android": {
+      "package": "ai.aura.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#0A0A0D"
+      },
+      "permissions": ["CAMERA", "READ_MEDIA_IMAGES", "POST_NOTIFICATIONS"],
+      "edgeToEdgeEnabled": true
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single"
+    },
+    "plugins": ["expo-camera", "expo-image-picker", "expo-font"],
+    "extra": {
+      "apiBaseUrl": "http://localhost:4000/api/v1",
+      "useMock": true
+    }
+  }
+}
